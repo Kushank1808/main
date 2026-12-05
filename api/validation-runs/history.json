@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "run-20261019T0737Z",
-      "started_at": "2026-10-19T07:37:06Z",
-      "invoices_checked": 37,
-      "summary": {
-        "PASS": 16,
-        "FAIL": 20,
-        "HOLD": 1
-      },
-      "trigger": "github-schedule"
-    },
-    {
       "run_id": "run-20261019T1528Z",
       "started_at": "2026-10-19T15:28:57Z",
       "invoices_checked": 37,
@@ -1840,6 +1829,17 @@
     {
       "run_id": "run-20261205T1659Z",
       "started_at": "2026-12-05T16:59:07Z",
+      "invoices_checked": 37,
+      "summary": {
+        "PASS": 16,
+        "FAIL": 20,
+        "HOLD": 1
+      },
+      "trigger": "github-schedule"
+    },
+    {
+      "run_id": "run-20261205T2307Z",
+      "started_at": "2026-12-05T23:07:17Z",
       "invoices_checked": 37,
       "summary": {
         "PASS": 16,
