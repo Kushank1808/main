@@ -1,11 +1,11 @@
 {
-  "run_id": "run-20261207T2140Z",
-  "started_at": "2026-12-07T21:40:07Z",
-  "finished_at": "2026-12-07T21:40:07Z",
+  "run_id": "run-20261208T0731Z",
+  "started_at": "2026-12-08T07:31:02Z",
+  "finished_at": "2026-12-08T07:31:02Z",
   "duration_seconds": 0.0,
   "schedule": {
     "interval_minutes": 60,
-    "next_run_at": "2026-12-07T22:40:07Z",
+    "next_run_at": "2026-12-08T08:31:02Z",
     "trigger": "github-schedule"
   },
   "source": "local api/",
